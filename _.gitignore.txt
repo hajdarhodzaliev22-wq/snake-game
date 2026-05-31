@@ -1,0 +1,37 @@
+# Операционные системы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Node (если когда-нибудь нужен)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Системные файлы
+*.log
+*.bak
+*.tmp
+
+# Разработка
+debug/
+test/
+.env.local
+.env.*.local
